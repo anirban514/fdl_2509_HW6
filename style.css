@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+}
+
+.ami{
+    width: 300px;
+   min-height: 200px;
+    position: absolute;
+box-shadow: 10px 10px 20px rgba(40, 189, 189, 70);
+left: 50%;
+gap: 10px;
+top: 50%;
+transform: translate(-50%, -50%);
+}
+.ami.tmi{
+    font-size: 20px;
+    position: absolute;
+    background-color: red;
+    color:redshade(255, 0, 0, 0.5);
+padding: 10px; 4px;
+width: 50%;
+top: 10px;
+border-radius: 5px 10px 10px 5px;
+}
+
+.ami .se{
+    padding: 10px 20px;
+    font-size: 20px;
+}
+.ami .se:hover{
+    color: red;
+    text-decoration: underline;
+}
+.hi{
+    color: rgb(0, 162, 255);
+    font-size: 20px;
+    padding: 10px 20px;
+    margin-right: 10px;
+    margin-left: 20px;
+}
+.bye{
+ text-decoration: line-through;
+    color: rgb(250, 74, 5);
+    font-size: 20px;
+}
